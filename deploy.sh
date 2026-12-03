@@ -85,7 +85,7 @@ sudo find "$RELEASES" -mindepth 1 -maxdepth 1 -type d | sort -r | tail -n +"$((K
   done
 
 echo "✓ Deployed $STAMP → $SITE"
-if curl -fsS -m 5 -o /dev/null "https://$SITE/" 2>/dev/null; then
+if curl -fsS -m 5 --resolve "$SITE:443:127.0.0.1" -o /dev/null "https://$SITE/" 2>/dev/null; then
   echo "  Live at https://$SITE/"
 else
   echo "  (https://$SITE/ is not answering yet. If this is the first run, setup.sh finishes the job.)"

@@ -66,7 +66,7 @@ echo "▶ nginx config"
 install_conf "$PROJECT_DIR/deploy/nginx.conf"
 
 echo "▶ Check"
-if curl -fsS -m 10 "https://$SITE/api/health" >/dev/null; then
+if curl -fsS -m 10 --resolve "$SITE:443:127.0.0.1" "https://$SITE/api/health" >/dev/null; then
   echo "✓ https://$SITE/ is live"
 else
   echo "⚠ https://$SITE/api/health did not answer."
