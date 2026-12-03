@@ -1,0 +1,34 @@
+[Unit]
+Description=Fax from a Swamp vote service (ulcer.musicsian.com)
+After=network.target
+
+[Service]
+Type=simple
+User=nginx
+Group=nginx
+WorkingDirectory=/var/www/ulcer.musicsian.com/current
+ExecStart=/usr/bin/python3 /var/www/ulcer.musicsian.com/current/server/votes.py
+Restart=on-failure
+RestartSec=5
+
+# Votes live outside the release directories so deploys never touch them.
+# systemd creates /var/lib/faxswamp owned by the service user.
+StateDirectory=faxswamp
+Environment=FAX_DB=/var/lib/faxswamp/votes.db
+Environment=FAX_BLURBS=/var/www/ulcer.musicsian.com/current/blurbs.json
+Environment=FAX_HOST=127.0.0.1
+Environment=FAX_PORT=8377
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=faxswamp
+
+[Install]
+WantedBy=multi-user.target
