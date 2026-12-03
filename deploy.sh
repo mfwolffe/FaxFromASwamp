@@ -37,8 +37,13 @@ sudo restorecon -R "$RELEASE" >/dev/null 2>&1 || true
 sudo -u nginx test -r "$RELEASE/public/index.html" || { echo "✗ nginx user cannot read the release"; exit 1; }
 
 echo "▶ Flip symlink"
-prev="$(readlink -f "$CURRENT" 2>/dev/null || true)"
-[[ -n "$prev" ]] && echo "  Previous: $prev"
+prev=""
+if [[ -L "$CURRENT" ]]; then
+  prev="$(readlink -f "$CURRENT" 2>/dev/null || true)"
+  # only a real release directory counts as something to roll back to
+  [[ "$prev" == "$RELEASES"/* && -d "$prev" ]] || prev=""
+fi
+if [[ -n "$prev" ]]; then echo "  Previous: $prev"; else echo "  No previous release"; fi
 sudo ln -sfn "$RELEASE" "$CURRENT"
 sudo restorecon "$CURRENT" >/dev/null 2>&1 || true
 

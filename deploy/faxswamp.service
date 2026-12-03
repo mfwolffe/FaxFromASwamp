@@ -6,7 +6,10 @@ After=network.target
 Type=simple
 User=nginx
 Group=nginx
-WorkingDirectory=/var/www/ulcer.musicsian.com/current
+# Not the "current" symlink: SELinux does not let systemd itself follow a
+# symlink labelled as web content, so the service would fail at CHDIR.
+# Python follows it fine when it opens the script below.
+WorkingDirectory=/var/lib/faxswamp
 ExecStart=/usr/bin/python3 /var/www/ulcer.musicsian.com/current/server/votes.py
 Restart=on-failure
 RestartSec=5
