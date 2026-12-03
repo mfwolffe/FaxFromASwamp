@@ -374,5 +374,58 @@ Big time celery fanatic Jerry Rheingold spotted enrolling the stalk at Millburn 
 Big time amateur cryptid Barry Loomis finally photographed in the Pine Barrens. He is devastated, because the photo came out perfectly clear.
 Big time shadow spotted on Dunlop Street with no guy attached.
 Big time Dennis spotted again. Different Dennis. The original Dennis remains at large.
+Big time fourth fax received from the swamp. It's a photo of our office, taken from inside.
+Big time revolving door technician Lucius Eberhardt-Nwachukwu spotted on his four thousandth rotation at a bank in Zurich. He insists he is not stuck and will not elaborate.
+Big time Orniferous Rex spotted at the Hawnackett Pawn Shop, buying back his old VHS player. Sources say there was a tape still in it. He watched it in the store and left without the player.
+Big time hay bale architect Winifred Pellegrino-Stroud spotted in rural Saskatchewan unveiling her masterwork after six years. It's a bale.
+Big time minor league mascot Sluggo the Clam spotted at a real estate closing in Modesto, in full costume. He got the house.
+Big time energetic ulcer announces its run for mayor of Hawnackett. Its slogan is "You'll Feel It."
+Big time hot dog cart philosopher Stavros Deligiannis-Boateng spotted outside the Cleveland courthouse, refusing to sell a hot dog until the customer can define "want." The line is around the block.
+Big time whale spotted in Lake Tahoe. Authorities say they've stopped asking how it got there and started asking who.
+Big time land-shark spotted at the Enterprise company retreat in Gatlinburg, participating in the trust fall. Sources say nobody fell.
+Big time carnival weight guesser Mel Szczepanski spotted working the room at a funeral home in Paducah. He was asked to leave after his third correct guess.
+Big time Grody Grady's Gravy Grotto opens in Biloxi. It's a day spa. The health department has toured the facility and left without speaking.
+Big time snow globe magnate Hortensia Villalobos-Grimm spotted outside her chalet in Innsbruck, trying to shake the house.
+Big time HOA president Randall Thistlewood-Okonjo spotted in Scottsdale at 3 AM, measuring a neighbor's grass with calipers. Sources say the grass has agreed to comply.
+Big time Hamsmith Goatfranklin spotted being escorted out of the Jelly Belly factory in Fairfield, California. Sources say he made it as far as the buttered popcorn vat.
+Big time octopus spotted at the Monterey Bay Aquarium holding eight clipboards. Staff say an inspection is underway and they are not passing.
+Big time roller rink DJ Sparkle Dan spotted in Dayton, playing the same song for the ninth straight hour. Skaters say they can't stop. Skaters say they don't want to.
+Big time Mercedes Stingray Elohuena spotted at league night at the Starlite Lanes in Toledo
+Sources say she bowled a 212 in a bedazzled wrist brace and bought the whole lane a pitcher
+When asked about the water tower that turned up in the wrong county in Arkansas, she said only, I don't move nothing that don't move me
+Big time tugboat spotted towing nothing across Puget Sound. The captain says it's the heaviest load of his career.
+Big time US President Terry Fan spotted appointing the Hartford owl as Secretary of the Interior. The owl was confirmed 98 to 2, and both dissenters were mice.
+Big time amateur hypnotist Phil Odenkirk-Mbatha spotted on stage in Branson, Missouri, clucking. Sources say the show went wrong very early and that the volunteer is fine.
+Big time professional mourner Concetta Abruzzi-Hale spotted wailing at a gender reveal in Newark after a booking error. It's a boy.
+Big time Newton Bingberry spotted on the beach in Cape May in long sleeves, a turtleneck, and gloves. He says he's just between things right now.
+Big time scarecrow spotted in a field outside Lincoln, Nebraska, two rows over from where it was yesterday.
+Big time Wallaby Wes spotted at the car wash on Johnston Street in Lafayette, berating the big brushes for not committing.
+Big time court stenographer Paulette Kirchner-Obi spotted at a Chili's in Tallahassee, transcribing every table. Table nine has asked to have something stricken.
+Big time Bern is now three hours ahead of the rest of Switzerland. Clock winder Horace Plimpton-Achebe was spotted crossing into Liechtenstein with the key.
+Big time Eggman Jubilee enters its fourth day inside the tunnel. Sources say a society has formed down there, with laws.
+Big time Tri-County Kennel Club awards Best in Show to a man named Curtis. Judges cited his coat and his gait.
+Big time parking enforcement officer Yolanda Trzebiatowski spotted on Dunlop Street, ticketing the shadow. It has no guy to forward the fine to.
+Big time lifelong understudy Bertrand Okafor-Lindgren spotted going on for the first time in thirty-one years at a dinner theater in Sarasota. Sources say the lead was not sick, so they both did it.
+Big time scallop collector Alexandar Situtinu reaches the summit. Sources say there was a hole there already. He recognized the work.
+Big time marching band from Elkhart, Indiana spotted in the Peruvian Andes, still in formation. They left for a parade in 2022 and missed a turn.
+Big time ruling from the naval tribunal in Norfolk. The sandwich is a sub. Bartholomew "Bisque" Nwosu was spotted on the pier, laughing until he had to sit down.
+Big time ice cream truck spotted in Anchorage at 3 AM, driving slowly with no music. Then the music came on.
+Big time Hobart Gap is now a Gap. Sources say khakis are forty percent off and the three people are working the registers.
+Big time archaeologist Dr. Imogen Castellanos-Rhee spotted outside Giza, unearthing a Blockbuster card from a sealed chamber. It's hers.
+Big time substitute teacher Mr. Glenn spotted in teachers' lounges in Osaka, Lisbon, and Quito at 12:15 local time, eating the same yogurt.
+Big time birdwatcher Clement Ashworth-Dlamini spotted by birds in the Everglades. They have logged him as "common."
+Big time Nadja spotting
+I owe her money now
+Big time postcard arrives at the Des Moines Marriott from elevator inspector Fenwick Oyelaran-Stubbs. It says, "Wish you were here. You will be."
+Big time chess grandmaster Yevgenia Brandt-Olufemi spotted in a park in Tbilisi, losing to a pigeon. She has requested a rematch. The pigeon has declined.
+Big time geese take possession of the Whoville horn. The first honk was recorded at 4:12 AM and broke windows in three counties.
+Big time report card comes home for Jerry Rheingold's stalk of celery. Straight A's, except in lunch.
+Big time actual cryptid spotted in the Pine Barrens, giving Barry Loomis notes on his crouch.
+Big time free sample tycoon Barb Kessenich completes her three hundredth lap of the Fargo Sam's Club. Sources say she is now on the payroll and nobody knows who approved it.
+Big time Thrumbo recall. Check your model number.
+Big time original Dennis spotted by the second Dennis. Sources say they nodded at each other and it got cold.
+Big time expert Paul Berrywood spotted alone at the Spokane airport, holding two boarding passes. Sources say the honey badger has migrated.
+Big time fax arrives at the Denny's in Barstow. Night manager Clive Abernathy did not read it. He already knew.
+Big time former anchor Tom spotted wading into a swamp outside Houma, Louisiana, carrying a fax machine over his head.
 
 
